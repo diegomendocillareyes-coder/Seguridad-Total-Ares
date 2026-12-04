@@ -1,0 +1,192 @@
+/* =========================================================
+   estilos-servicios.css — servicios, disponibilidad y cotización
+   ========================================================= */
+
+/* Presentación con imagen */
+.servicios-intro {
+  display: grid;
+  gap: 1.5rem 3rem;
+  align-items: center;
+}
+
+.servicios-intro figure { margin: 0; }
+
+.servicios-intro img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra-alta);
+}
+
+.servicios-intro p { color: var(--texto-suave); font-size: 1.05rem; }
+
+/* Grupos de servicios */
+.grupo-servicios + .grupo-servicios { margin-top: 2.5rem; }
+
+.grupo-servicios h3 {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding-bottom: 0.3rem;
+  font-size: 1.3rem;
+  border-bottom: 3px solid var(--rojo-600);
+}
+
+.grupo-lista {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.servicio {
+  display: flex;
+  flex-direction: column;
+  padding: 1.4rem;
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-left: 5px solid var(--azul-800);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  transition: border-color var(--transicion), box-shadow var(--transicion), transform var(--transicion);
+}
+
+.servicio:hover,
+.servicio:focus-within {
+  border-left-color: var(--rojo-600);
+  box-shadow: var(--sombra-alta);
+  transform: translateY(-3px);
+}
+
+.servicio h4 {
+  margin: 0 0 0.4em;
+  font-size: 1.1rem;
+  color: var(--azul-800);
+}
+
+.servicio p { flex: 1; color: var(--texto-suave); }
+.servicio .boton { align-self: flex-start; }
+
+/* Tabla de disponibilidad */
+.tabla-contenedor {
+  overflow: hidden;
+  background: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+}
+
+.tabla-servicios {
+  width: 100%;
+  border-collapse: collapse;
+  color: var(--texto);
+}
+
+.tabla-servicios caption {
+  padding: 1rem 1.25rem;
+  text-align: left;
+  font-weight: 600;
+  color: var(--azul-900);
+  background: var(--azul-100);
+}
+
+.tabla-servicios th,
+.tabla-servicios td {
+  padding: 0.9rem 1.25rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--borde);
+}
+
+.tabla-servicios thead th {
+  color: var(--blanco);
+  background: var(--azul-800);
+  border-bottom: 0;
+}
+
+.tabla-servicios tbody th {
+  font-weight: 600;
+  color: var(--azul-800);
+}
+
+.tabla-servicios tbody tr:nth-child(even) { background: #f7f9fd; }
+.tabla-servicios tbody tr:last-child > * { border-bottom: 0; }
+.tabla-servicios tbody tr { transition: background var(--transicion); }
+.tabla-servicios tbody tr:hover { background: var(--azul-100); }
+
+.tabla-nota {
+  margin: 0.9rem 0 0;
+  font-size: 0.95rem;
+  color: var(--texto-suave);
+}
+
+/* Cotización */
+.cotizacion-grid {
+  display: grid;
+  gap: 2rem 3rem;
+  align-items: start;
+}
+
+.cotizacion-texto p { color: var(--texto-suave); font-size: 1.05rem; }
+
+.cotizacion-texto ul {
+  margin: 0;
+  padding-left: 1.2em;
+  color: var(--texto-suave);
+}
+
+.cotizacion-texto li { margin-bottom: 0.4em; }
+
+@media (min-width: 900px) {
+  .servicios-intro { grid-template-columns: 1.1fr 1fr; }
+  .grupo-lista { grid-template-columns: repeat(2, 1fr); }
+  .cotizacion-grid { grid-template-columns: 1fr 1.3fr; }
+  .cotizacion-texto { position: sticky; top: 6rem; }
+}
+
+/* Tabla apilada en pantallas pequeñas: cada fila se muestra como una ficha */
+@media (max-width: 700px) {
+  .tabla-servicios,
+  .tabla-servicios tbody,
+  .tabla-servicios tr,
+  .tabla-servicios th,
+  .tabla-servicios td { display: block; }
+
+  .tabla-servicios caption {
+    display: block;
+    width: 100%;
+  }
+
+  .tabla-servicios thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+
+  .tabla-servicios tbody tr {
+    padding: 0.5rem 0;
+    border-bottom: 6px solid var(--fondo);
+  }
+
+  .tabla-servicios tbody tr:last-child { border-bottom: 0; }
+
+  .tabla-servicios tbody th,
+  .tabla-servicios tbody td {
+    padding: 0.35rem 1.1rem;
+    border-bottom: 0;
+  }
+
+  .tabla-servicios tbody th { font-size: 1.05rem; }
+
+  .tabla-servicios tbody td::before {
+    content: attr(data-etiqueta);
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--texto-suave);
+  }
+}
+
+@media (max-width: 480px) {
+  .servicio .boton { width: 100%; }
+}

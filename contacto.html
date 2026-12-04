@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto | Seguridad Total S.A.C.</title>
+    <meta
+      name="description"
+      content="Contacta a Seguridad Total S.A.C.: teléfono, correo, dirección, horario y formulario de mensaje."
+    />
+    <meta name="theme-color" content="#0a2a66" />
+    <link rel="icon" type="image/png" href="img/Logo-450.png" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/estilos-contacto.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera">
+      <div class="contenedor cabecera-interna">
+        <a
+          class="logo-enlace"
+          href="index.html"
+          aria-label="Seguridad Total S.A.C., ir al inicio"
+        >
+          <img
+            src="img/Logo-450.png"
+            width="450"
+            height="186"
+            alt="Logo de ARES Seguridad Total S.A.C."
+          />
+        </a>
+        <button
+          class="menu-boton"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          data-menu-toggle
+        >
+          <span class="menu-icono" aria-hidden="true"></span>
+          <span>Menú</span>
+        </button>
+        <nav
+          class="nav-principal"
+          id="menu-principal"
+          aria-label="Principal"
+          data-menu
+          data-abierto="false"
+        >
+          <ul class="nav-lista">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html">Productos</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="titulo-pagina" aria-labelledby="titulo-contacto">
+        <div class="contenedor">
+          <h1 id="titulo-contacto">Contáctanos</h1>
+          <p>
+            Si deseas más información sobre nuestros productos y servicios,
+            puedes comunicarte con nosotros a través de los siguientes medios.
+          </p>
+        </div>
+      </section>
+
+      <section class="seccion" aria-label="Contacto">
+        <div class="contenedor contacto-grid">
+          <article class="panel-contacto" aria-labelledby="titulo-datos">
+            <h2 id="titulo-datos">Información de Contacto</h2>
+            <dl class="datos-contacto">
+              <div>
+                <dt>Teléfono</dt>
+                <dd><a href="tel:+51995623896">+51 995 623 896</a></dd>
+              </div>
+              <div>
+                <dt>Correo</dt>
+                <dd>
+                  <a href="mailto:ares@aresseguridadtotal.com"
+                    >ares@aresseguridadtotal.com</a
+                  >
+                </dd>
+              </div>
+              <div>
+                <dt>Dirección</dt>
+                <dd>Av. Principal 123, Lima, Perú</dd>
+              </div>
+              <div>
+                <dt>Horario</dt>
+                <dd>Lunes a Sábado de 8:00 a.m. a 6:00 p.m.</dd>
+              </div>
+            </dl>
+            <div class="redes">
+              <a
+                class="boton boton-claro"
+                href="https://www.facebook.com/aresseguridadtotalsac"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Facebook<span class="solo-lectores">
+                  (se abre en una pestaña nueva)</span
+                ></a
+              >
+              <a
+                class="boton boton-claro"
+                href="https://www.instagram.com/ares_seguridadtotal"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Instagram<span class="solo-lectores">
+                  (se abre en una pestaña nueva)</span
+                ></a
+              >
+            </div>
+          </article>
+
+          <div class="formulario-contacto">
+            <h2 id="titulo-formulario">Envíanos un mensaje</h2>
+            <form
+              class="formulario"
+              data-formulario
+              data-asunto="Mensaje desde el sitio web"
+              aria-labelledby="titulo-formulario"
+              method="post"
+            >
+              <noscript
+                ><p class="formulario-aviso">
+                  Este formulario necesita JavaScript. Mientras tanto,
+                  escríbenos a
+                  <a href="mailto:ares@aresseguridadtotal.com"
+                    >ares@aresseguridadtotal.com</a
+                  >
+                  o llama al <a href="tel:+51995623896">+51 995 623 896</a>.
+                </p></noscript
+              >
+              <p class="formulario-aviso">
+                Este sitio no envía los datos a un servidor. Al completar el
+                formulario podrás abrir tu correo con el mensaje listo.
+              </p>
+
+              <div class="campo">
+                <label for="nombre">Nombre Completo</label>
+                <input
+                  type="text"
+                  id="nombre"
+                  name="nombre"
+                  autocomplete="name"
+                  required
+                  aria-describedby="error-nombre"
+                />
+                <p class="campo-error" id="error-nombre"></p>
+              </div>
+
+              <div class="campo">
+                <label for="correo">Correo Electrónico</label>
+                <input
+                  type="email"
+                  id="correo"
+                  name="correo"
+                  autocomplete="email"
+                  required
+                  aria-describedby="error-correo"
+                />
+                <p class="campo-error" id="error-correo"></p>
+              </div>
+
+              <div class="campo">
+                <label for="telefono">Teléfono</label>
+                <input
+                  type="tel"
+                  id="telefono"
+                  name="telefono"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  required
+                  aria-describedby="ayuda-telefono error-telefono"
+                />
+                <p class="campo-ayuda" id="ayuda-telefono">
+                  Por ejemplo: +51 999 999 999
+                </p>
+                <p class="campo-error" id="error-telefono"></p>
+              </div>
+
+              <div class="campo">
+                <label for="mensaje">Mensaje</label>
+                <textarea
+                  id="mensaje"
+                  name="mensaje"
+                  rows="5"
+                  required
+                  aria-describedby="error-mensaje"
+                ></textarea>
+                <p class="campo-error" id="error-mensaje"></p>
+              </div>
+
+              <p class="estado-formulario" role="status" data-estado></p>
+
+              <div class="formulario-acciones">
+                <button class="boton" type="submit">Enviar Mensaje</button>
+                <button class="boton boton-secundario" type="reset">
+                  Borrar datos
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor pie-grid">
+        <section aria-labelledby="pie-empresa">
+          <h2 id="pie-empresa">Seguridad Total S.A.C.</h2>
+          <a
+            class="pie-marca"
+            href="index.html"
+            aria-label="ARES Seguridad Total, ir al inicio"
+          >
+            <img
+              src="img/Logo-450.png"
+              width="450"
+              height="186"
+              alt="Logo de ARES Seguridad Total S.A.C."
+              loading="lazy"
+            />
+          </a>
+          <p>
+            Seguridad, vigilancia y resguardo para empresas, hogares, eventos y
+            personas.
+          </p>
+        </section>
+        <section aria-labelledby="pie-contacto">
+          <h2 id="pie-contacto">Contacto</h2>
+          <address>
+            <ul>
+              <li>Dirección: Av. Principal 123, Lima, Perú</li>
+              <li>Teléfono: <a href="tel:+51995623896">+51 995 623 896</a></li>
+              <li>
+                Email:
+                <a href="mailto:ares@aresseguridadtotal.com"
+                  >ares@aresseguridadtotal.com</a
+                >
+              </li>
+              <li>Horario: Lunes a Sábado de 8:00 a.m. a 6:00 p.m.</li>
+            </ul>
+          </address>
+        </section>
+        <section aria-labelledby="pie-enlaces">
+          <h2 id="pie-enlaces">Síguenos</h2>
+          <ul>
+            <li>
+              <a
+                href="https://www.facebook.com/aresseguridadtotalsac"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Facebook<span class="solo-lectores">
+                  (se abre en una pestaña nueva)</span
+                ></a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/ares_seguridadtotal"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Instagram<span class="solo-lectores">
+                  (se abre en una pestaña nueva)</span
+                ></a
+              >
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="pie-legal">
+        <div class="contenedor">
+          <p>© 2024 Seguridad Total S.A.C. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

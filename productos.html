@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Productos | Seguridad Total S.A.C.</title>
+    <meta
+      name="description"
+      content="Catálogo de productos de seguridad: cámaras, grabadores, alarmas, sensores, control de acceso, videoporteros y seguridad perimetral."
+    />
+    <meta name="theme-color" content="#0a2a66" />
+    <link rel="icon" type="image/png" href="img/Logo-450.png" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/estilos-productos.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera">
+      <div class="contenedor cabecera-interna">
+        <a
+          class="logo-enlace"
+          href="index.html"
+          aria-label="Seguridad Total S.A.C., ir al inicio"
+        >
+          <img
+            src="img/Logo-450.png"
+            width="450"
+            height="186"
+            alt="Logo de ARES Seguridad Total S.A.C."
+          />
+        </a>
+        <button
+          class="menu-boton"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          data-menu-toggle
+        >
+          <span class="menu-icono" aria-hidden="true"></span>
+          <span>Menú</span>
+        </button>
+        <nav
+          class="nav-principal"
+          id="menu-principal"
+          aria-label="Principal"
+          data-menu
+          data-abierto="false"
+        >
+          <ul class="nav-lista">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="productos.html" aria-current="page">Productos</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="titulo-pagina" aria-labelledby="titulo-productos">
+        <div class="contenedor">
+          <h1 id="titulo-productos">Productos</h1>
+          <p>
+            Equipos de seguridad para hogares, negocios y empresas. Elige una
+            categoría y consulta los detalles de cada producto.
+          </p>
+        </div>
+      </section>
+
+      <section class="seccion" aria-labelledby="titulo-catalogo">
+        <div class="contenedor">
+          <h2 class="solo-lectores" id="titulo-catalogo">
+            Catálogo de productos
+          </h2>
+          <div
+            class="filtros"
+            role="group"
+            aria-label="Filtrar productos por categoría"
+            data-filtros
+          >
+            <button
+              class="filtro"
+              type="button"
+              data-filtro="todos"
+              aria-pressed="true"
+            >
+              Todos
+            </button>
+            <button
+              class="filtro"
+              type="button"
+              data-filtro="videovigilancia"
+              aria-pressed="false"
+            >
+              Videovigilancia
+            </button>
+            <button
+              class="filtro"
+              type="button"
+              data-filtro="alarmas"
+              aria-pressed="false"
+            >
+              Alarmas y detección
+            </button>
+            <button
+              class="filtro"
+              type="button"
+              data-filtro="acceso"
+              aria-pressed="false"
+            >
+              Control de acceso
+            </button>
+            <button
+              class="filtro"
+              type="button"
+              data-filtro="perimetral"
+              aria-pressed="false"
+            >
+              Seguridad perimetral
+            </button>
+          </div>
+          <p class="resultados" role="status" data-filtro-estado></p>
+          <div class="catalogo">
+            <article
+              class="producto"
+              data-categoria="videovigilancia"
+              data-item
+            >
+              <div class="producto-media media-contener">
+                <img
+                  src="img/C%C3%A1maraV.jpg"
+                  width="225"
+                  height="225"
+                  alt="Cámara de seguridad blanca con doble lente y dos antenas, vista de frente."
+                  loading="lazy"
+                />
+              </div>
+              <div class="producto-cuerpo">
+                <h3 data-item-titulo>Cámaras de seguridad (IP y CCTV)</h3>
+                <p>Sistemas de vigilancia para hogares y empresas.</p>
+                <div hidden data-item-detalle>
+                  <p>
+                    Las cámaras permiten vigilar y registrar lo que ocurre en
+                    accesos, pasillos, almacenes y exteriores.
+                  </p>
+                  <p>
+                    Existen cámaras IP, que trabajan por red, y cámaras CCTV
+                    analógicas. Consúltanos cuál se ajusta mejor a tu espacio.
+                  </p>
+                </div>
+                <button
+                  class="boton boton-secundario"
+                  type="button"
+                  data-abrir-detalle
+                >
+                  Ver detalles<span class="solo-lectores">
+                    de Cámaras de seguridad (IP y CCTV)</span
+                  >
+                </button>
+              </div>
+            </article>
+            <article
+              class="producto"
+              data-categoria="videovigilancia"
+              data-item
+            >
+              <div class="producto-media media-contener">
+                <img
+                  src="img/Grabadores.jpg"
+                  width="225"
+                  height="225"
+                  alt="Grabador DVR y NVR."
+                  loading="lazy"
+                />
+              </div>
+              <div class="producto-cuerpo">
+                <h3 data-item-titulo>Grabadores DVR y NVR</h3>
+                <p>
+                  Equipos que almacenan y permiten revisar las imágenes de las
+                  cámaras.
+                </p>
+                <div hidden data-item-detalle>
+                  <p>
+                    Un DVR se usa con cámaras analógicas y un NVR con cámaras
+                    IP.
+                  </p>
+                  <p>
+                    La cantidad de cámaras compatibles y la capacidad de
+                    almacenamiento dependen del modelo; consúltalo antes de
+                    elegir.
+                  </p>
+                </div>
+                <button
+                  class="boton boton-secundario"
+                  type="button"
+                  data-abrir-detalle
+                >
+                  Ver detalles<span class="solo-lectores">
+                    de Grabadores DVR y NVR</span
+                  >
+                </button>
+              </div>
+            </article>
+            <article
+              class="producto"
+              data-categoria="videovigilancia"
+              data-item
+            >
+              <div class="producto-media media-contener">
+                <img
+                  src="img/Accesorios.jpg"
+                  width="1200"
+                  height="1097"
+                  alt="Conjunto de accesorios para CCTV: cables, conectores, fuentes de poder, adaptadores, micrófono y probador de cables."
+                  loading="lazy"
+                />
+              </div>
+              <div class="producto-cuerpo">
+                <h3 data-item-titulo>Accesorios para CCTV</h3>
+                <p>
+                  Cables, conectores, fuentes de poder y herramientas para
+                  instalar y mantener sistemas de cámaras.
+                </p>
+                <div hidden data-item-detalle>
+                  <p>
+                    Incluyen elementos como cables, conectores, fuentes de
+                    alimentación, adaptadores y probadores de cable.
+                  </p>
+                  <p>
+                    Pregunta por los accesorios que necesita tu instalación y su
+                    disponibilidad.
+                  </p>
+                </div>
+                <button
+                  class="boton boton-secundario"
+                  type="button"
+                  data-abrir-detalle
+                >
+                  Ver detalles<span class="solo-lectores">
+                    de Accesorios para CCTV</span
+                  >
+                </button>
+              </div>
+            </article>
+            <article class="producto" data-categoria="alarmas" data-item>
+              <div class="producto-media media-contener">
+                <img
+                  src="img/SistemaAlarma.jpg"
+                  width="225"
+                  height="225"
+                  alt="Sirena de alarma negra con luz roja, sensores de puerta y de movimiento y dos controles remotos."
+                  loading="lazy"
+                />
+              </div>
+              <div class="producto-cuerpo">
+                <h3 data-item-titulo>Alarmas inteligentes</h3>
+                <p>Protección avanzada contra intrusiones.</p>
+                <div hidden data-item-detalle>
+                  <p>
+                    Un sistema de alarma combina una sirena con sensores y
+                    controles remotos para avisar ante una intrusión.
+                  </p>
+                  <p>
+                    Consulta qué modelos hay y cuántos sensores necesita tu
+                    vivienda o negocio.
+                  </p>
+                </div>
+                <button
+                  class="boton boton-secundario"
+                  type="button"
+                  data-abrir-detalle
+                >
+                  Ver detalles<span class="solo-lectores">
+                    de Alarmas inteligentes</span
+                  >
+                </button>
+              </div>
+            </article>
+            <article class="producto" data-categoria="alarmas" data-item>
+              <div class="producto-media">
+                <img
+                  src="img/sensor.jpg"
+                  width="1200"
+                  height="668"
+                  alt="Sensor de movimiento instalado en una pared, con ondas que representan su zona de detección."
+                  loading="lazy"
+                />
+              </div>
+              <div class="producto-cuerpo">
+                <h3 data-item-titulo>Sensores de movimiento</h3>
+                <p>
+                  Dispositivos electrónicos que detectan presencia o
+                  desplazamiento físico en un área determinada.
+                </p>
+                <div hidden data-item-detalle>
+                  <p>
+                    Se instalan en pasillos, salas o accesos y envían un aviso
+                    cuando detectan movimiento.
+                  </p>
+                  <p>
+                    El alcance y la forma de instalación dependen del modelo.
+                  </p>
+                </div>
+                <button
+                  class="boton boton-secundario"
+                  type="button"
+                  data-abrir-detalle
+                >
+                  Ver detalles<span class="solo-lectores">
+                    de Sensores de movimiento</span
+                  >
+                </button>
+              </div>
+            </article>
+            <article class="producto" data-categoria="alarmas" data-item>
+              <div class="producto-media media-icono" aria-hidden="true">
+                <img
+                  src="img/sensoresapertura.jpg"
+                  width="225"
+                  height="225"
+                  alt="Grabador DVR y NVR."
+                  loading="lazy"
+                />
+              </div>
+              <div class="producto-cuerpo">
+                <h3 data-item-titulo>Sensores de apertura</h3>
+                <p>
+                  Detectan cuando se abre una puerta o una ventana y avisan al
+                  sistema de alarma.
+                </p>
+                <div hidden data-item-detalle>
+                  <p>
+                    Constan de dos piezas que se colocan en el marco y en la
+                    hoja de la puerta o ventana.
+                  </p>
+                  <p>
+                    Pregunta por la compatibilidad con el sistema de alarma que
+                    ya tengas.
+                  </p>
+                </div>
+                <button
+                  class="boton boton-secundario"
+                  type="button"
+                  data-abrir-detalle
+                >
+                  Ver detalles<span class="solo-lectores">
+                    de Sensores de apertura</span
+                  >
+                </button>
+              </div>
+            </article>
+            <article class="producto" data-categoria="acceso" data-item>
+              <div class="producto-media">
+                <img
+                  src="img/CerraduraE.jpg"
+                  width="225"
+                  height="225"
+                  alt="Cerradura electrónica con manija instalada en una puerta de madera."
+                  loading="lazy"
+                />
+              </div>
+              <div class="producto-cuerpo">
+                <h3 data-item-titulo>Control de acceso</h3>
+                <p>Cerraduras biométricas y electrónicas.</p>
+                <div hidden data-item-detalle>
+                  <p>
+                    Las cerraduras electrónicas permiten abrir una puerta sin
+                    llave tradicional, por ejemplo con clave o huella.
+                  </p>
+                  <p>
+                    Consulta qué modelos se adaptan al tipo de puerta que
+                    quieres proteger.
+                  </p>
+                </div>
+                <button
+                  class="boton boton-secundario"
+                  type="button"
+                  data-abrir-detalle
+                >
+                  Ver detalles<span class="solo-lectores">
+                    de Control de acceso</span
+                  >
+                </button>
+              </div>
+            </article>
+            <article class="producto" data-categoria="acceso" data-item>
+              <div class="producto-media media-contener">
+                <img
+                  src="img/lector.jpg"
+                  width="500"
+                  height="500"
+                  alt="Lector biométrico de huella digital con pantalla y teclado numérico."
+                  loading="lazy"
+                />
+              </div>
+              <div class="producto-cuerpo">
+                <h3 data-item-titulo>Lectores biométricos</h3>
+                <p>
+                  Dispositivos tecnológicos que identifican o verifican la
+                  identidad de una persona.
+                </p>
+                <div hidden data-item-detalle>
+                  <p>
+                    Un lector biométrico valida a la persona con datos propios
+                    de su cuerpo, como la huella dactilar.
+                  </p>
+                  <p>
+                    Pregunta por las funciones disponibles y por cuántas
+                    personas se pueden registrar.
+                  </p>
+                </div>
+                <button
+                  class="boton boton-secundario"
+                  type="button"
+                  data-abrir-detalle
+                >
+                  Ver detalles<span class="solo-lectores">
+                    de Lectores biométricos</span
+                  >
+                </button>
+              </div>
+            </article>
+            <article class="producto" data-categoria="acceso" data-item>
+              <div class="producto-media media-icono">
+                <img
+                  src="img/tarjetateclado.jpg"
+                  width="225"
+                  height="225"
+                  alt="Grabador DVR y NVR."
+                  loading="lazy"
+                />
+              </div>
+              <div class="producto-cuerpo">
+                <h3 data-item-titulo>Control por tarjeta o teclado</h3>
+                <p>
+                  Permite abrir accesos con una tarjeta, una clave o una
+                  combinación de ambas.
+                </p>
+                <div hidden data-item-detalle>
+                  <p>
+                    Es una opción para oficinas, almacenes y áreas restringidas
+                    donde se quiere limitar quién entra.
+                  </p>
+                  <p>
+                    Consulta los modelos y las formas de instalación
+                    disponibles.
+                  </p>
+                </div>
+                <button
+                  class="boton boton-secundario"
+                  type="button"
+                  data-abrir-detalle
+                >
+                  Ver detalles<span class="solo-lectores">
+                    de Control por tarjeta o teclado</span
+                  >
+                </button>
+              </div>
+            </article>
+            <article class="producto" data-categoria="acceso" data-item>
+              <div class="producto-media media-icono">
+                <img
+                  src="img/videoporteros.jpg"
+                  width="225"
+                  height="225"
+                  alt="Grabador DVR y NVR."
+                  loading="lazy"
+                />
+              </div>
+              <div class="producto-cuerpo">
+                <h3 data-item-titulo>Videoporteros</h3>
+                <p>
+                  Permiten ver y atender a quien llama antes de abrir la puerta.
+                </p>
+                <div hidden data-item-detalle>
+                  <p>
+                    Un videoportero combina cámara, audio y pantalla para
+                    identificar a las visitas desde el interior.
+                  </p>
+                  <p>
+                    Consulta qué tipos existen y cuál es compatible con tu
+                    entrada.
+                  </p>
+                </div>
+                <button
+                  class="boton boton-secundario"
+                  type="button"
+                  data-abrir-detalle
+                >
+                  Ver detalles<span class="solo-lectores">
+                    de Videoporteros</span
+                  >
+                </button>
+              </div>
+            </article>
+            <article class="producto" data-categoria="perimetral" data-item>
+              <div class="producto-media">
+                <img
+                  src="img/cerco.jpg"
+                  width="547"
+                  height="365"
+                  alt="Cerco eléctrico con alambres tensados sobre un muro perimetral junto a una instalación industrial, al atardecer."
+                  loading="lazy"
+                />
+              </div>
+              <div class="producto-cuerpo">
+                <h3 data-item-titulo>Cercos eléctricos</h3>
+                <p>
+                  Sistemas de seguridad perimetral que utilizan alto voltaje y
+                  bajo amperaje.
+                </p>
+                <div hidden data-item-detalle>
+                  <p>
+                    Se instalan sobre muros o rejas para disuadir y detectar
+                    intentos de ingreso por el perímetro.
+                  </p>
+                  <p>
+                    Es un equipo que requiere instalación profesional; consulta
+                    antes de decidir.
+                  </p>
+                </div>
+                <button
+                  class="boton boton-secundario"
+                  type="button"
+                  data-abrir-detalle
+                >
+                  Ver detalles<span class="solo-lectores">
+                    de Cercos eléctricos</span
+                  >
+                </button>
+              </div>
+            </article>
+            <article class="producto" data-categoria="perimetral" data-item>
+              <div class="producto-media media-icono">
+                <img
+                  src="img/perimetral.jpg"
+                  width="225"
+                  height="225"
+                  alt="Grabador DVR y NVR."
+                  loading="lazy"
+                />
+              </div>
+              <div class="producto-cuerpo">
+                <h3 data-item-titulo>Detección perimetral</h3>
+                <p>
+                  Sensores y alertas para proteger el contorno de un terreno o
+                  inmueble.
+                </p>
+                <div hidden data-item-detalle>
+                  <p>
+                    Complementan a las cercas y los muros avisando cuando
+                    alguien se acerca o intenta cruzar el límite del terreno.
+                  </p>
+                  <p>
+                    Consulta qué soluciones existen según la forma y el tamaño
+                    de tu perímetro.
+                  </p>
+                </div>
+                <button
+                  class="boton boton-secundario"
+                  type="button"
+                  data-abrir-detalle
+                >
+                  Ver detalles<span class="solo-lectores">
+                    de Detección perimetral</span
+                  >
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <aside class="ayuda-eleccion" aria-labelledby="titulo-ayuda">
+            <div>
+              <h2 id="titulo-ayuda">¿No sabes cuál elegir?</h2>
+              <p>
+                Escríbenos y cuéntanos qué necesitas proteger. La empresa te
+                indicará qué productos están disponibles y cuáles se ajustan a
+                tu caso.
+              </p>
+            </div>
+            <a class="boton" href="contacto.html">Consultar con la empresa</a>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <dialog id="dialogo-detalle" aria-labelledby="dialogo-titulo">
+      <div class="dialogo-contenido">
+        <div class="dialogo-cabecera">
+          <h2 id="dialogo-titulo" data-dialogo-titulo>Detalle</h2>
+          <button
+            class="dialogo-cerrar"
+            type="button"
+            data-cerrar-dialogo
+            aria-label="Cerrar ventana"
+          >
+            &times;
+          </button>
+        </div>
+        <div data-dialogo-cuerpo></div>
+        <p class="dialogo-nota">
+          Modelos, disponibilidad y condiciones se confirman directamente con
+          Seguridad Total S.A.C.
+        </p>
+        <div class="dialogo-acciones">
+          <a class="boton" href="contacto.html" data-dialogo-accion
+            >Consultar con la empresa</a
+          >
+          <button
+            class="boton boton-secundario"
+            type="button"
+            data-cerrar-dialogo
+          >
+            Cerrar
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="pie">
+      <div class="contenedor pie-grid">
+        <section aria-labelledby="pie-empresa">
+          <h2 id="pie-empresa">Seguridad Total S.A.C.</h2>
+          <a
+            class="pie-marca"
+            href="index.html"
+            aria-label="ARES Seguridad Total, ir al inicio"
+          >
+            <img
+              src="img/Logo-450.png"
+              width="450"
+              height="186"
+              alt="Logo de ARES Seguridad Total S.A.C."
+              loading="lazy"
+            />
+          </a>
+          <p>
+            Seguridad, vigilancia y resguardo para empresas, hogares, eventos y
+            personas.
+          </p>
+        </section>
+        <section aria-labelledby="pie-contacto">
+          <h2 id="pie-contacto">Contacto</h2>
+          <address>
+            <ul>
+              <li>Dirección: Av. Principal 123, Lima, Perú</li>
+              <li>Teléfono: <a href="tel:+51995623896">+51 995 623 896</a></li>
+              <li>
+                Email:
+                <a href="mailto:ares@aresseguridadtotal.com"
+                  >ares@aresseguridadtotal.com</a
+                >
+              </li>
+              <li>Horario: Lunes a Sábado de 8:00 a.m. a 6:00 p.m.</li>
+            </ul>
+          </address>
+        </section>
+        <section aria-labelledby="pie-enlaces">
+          <h2 id="pie-enlaces">Síguenos</h2>
+          <ul>
+            <li>
+              <a
+                href="https://www.facebook.com/aresseguridadtotalsac"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Facebook<span class="solo-lectores">
+                  (se abre en una pestaña nueva)</span
+                ></a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/ares_seguridadtotal"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Instagram<span class="solo-lectores">
+                  (se abre en una pestaña nueva)</span
+                ></a
+              >
+            </li>
+          </ul>
+        </section>
+      </div>
+      <div class="pie-legal">
+        <div class="contenedor">
+          <p>© 2024 Seguridad Total S.A.C. Todos los derechos reservados.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
