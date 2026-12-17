@@ -1,11 +1,5 @@
 # 🛡️ Seguridad Total S.A.C. | Sitio Web Corporativo
 
-\<p align="center">   \*\*Seguridad, vigilancia y resguardo\*\*   \<br>   Sitio web corporativo desarrollado para presentar los servicios y soluciones de Seguridad Total S.A.C. \</p>
-
-\<p align="center">   \<a href="[https://seguridad-total-ares.vercel.app/](https://seguridad-total-ares.vercel.app/)">🌐 Ver sitio web\</a> \</p>
-
----
-
 ## 📌 Descripción del proyecto
 
 Desarrollo de un sitio web corporativo para **Seguridad Total S.A.C.**, empresa peruana dedicada a brindar soluciones de seguridad, vigilancia y resguardo para empresas, hogares, eventos y personas.
